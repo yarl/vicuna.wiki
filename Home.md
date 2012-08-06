@@ -1,1 +1,3 @@
-Welcome to the vicuna wiki!
+Welcome to VicuñaUploader wiki!
+
+### [[How to use VicuñaUploader|How to use]]
