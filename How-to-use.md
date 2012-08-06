@@ -1,0 +1,1 @@
+![Main window](http://i.imgur.com/EF2Ou.png)
