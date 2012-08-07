@@ -21,7 +21,7 @@ Below you can see how to use file panels. If you want to edit multiple files at 
 
 ![File panel](http://i.imgur.com/JH88m.png)
 
-## 7. Log-in
+## 5. Log-in
 To log-in press <code>Ctrl+`</code> and write your Wikimedia login and password.
 
 ## 6. Upload files
