@@ -1,0 +1,33 @@
+This page shows you how to quickly upload own images to Wikimedia Commons
+
+## 1. Open VicuñaUploader
+If you have problems, see [[help page|How to open]].
+
+## 2. Edit settings
+Open settings window (<code>Ctrl+T</code>). In fact, default settings are OK for typical upload. 
+
+![Settings form](http://i.imgur.com/7sg7q.png)
+
+1. The most important option – **license** of your files. Recommended one is Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0). You can read about it [at Creative Commons website](http://creativecommons.org/licenses/by-sa/3.0/).
+2. Here you can put your **attribution** or **credit line** (eg. <code>John Doe / Wikimedia Commons / CC-BY-SA-3.0</code>). See also [Commons page about it](http://commons.wikimedia.org/wiki/Commons:Credit_line).
+3. Here you can put **categories for all files**, semicolon (<code>;</code>) separated.
+4. This field is for **extra wikitext**, eg. templates like [{{Personality rights}}](http://commons.wikimedia.org/wiki/Template:Personality_rights), [{{Trademarked}}](http://commons.wikimedia.org/wiki/Template:Trademarked) as well as OTRS permissions.
+
+## 3. Load files
+To load files press <code>Ctrl+Space</code>, use yellow folder icon or just drag them into main window.
+
+## 4. Add description and select to upload
+Below you can see how to use file panels. If you want to edit multiple files at once select them (just mouse left-click and <code>Shift</code>/<code>Ctrl</code>, you will see panel's darker background).
+
+![File panel](http://i.imgur.com/JH88m.png)
+
+## 7. Log-in
+To log-in press <code>Ctrl+`</code> and write your Wikimedia login and password.
+
+## 6. Upload files
+To upload files press <code>Ctrl+U</code> or upload icon in the right bottom corner. Before upload program will check files' names (if they are unique, free at Wikimedia Commons server, without DSFC and IMG in it).
+
+## 7. Voilà!
+Now your files should be at Commons. If you selected option _create gallery after upload_ you should see it as a subpage of your userpage.
+
+If you'll close program, all settings will be automatically saved (except password).
