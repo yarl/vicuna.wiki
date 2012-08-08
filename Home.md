@@ -1,5 +1,5 @@
-Welcome to VicuñaUploader wiki!
-![Logo](http://i.imgur.com/yVlPs.png)
+![Logo](http://i.imgur.com/yVlPs.png)<br/>
+_Welcome to VicuñaUploader wiki!_
 
 ### [[How to use VicuñaUploader – quick start|Quick start]]
 [[How to open .jar file|How to open]]
