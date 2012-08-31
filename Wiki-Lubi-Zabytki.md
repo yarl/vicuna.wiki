@@ -1,10 +1,11 @@
-Ta strona wyjaśnia jak w łatwy sposób załadować zdjęcia do konkursu Wiki Lubi Zabytki
+**Ta strona wyjaśnia jak w łatwy sposób załadować zdjęcia do konkursu Wiki Lubi Zabytki.**
+
+[Pobierz VicuñaUploader w wersji **Wiki Lubi Zabytki**](https://github.com/yarl/vicuna/downloads)
 
 ## 1. Start
 Powinno wystarczyć dwukrotne kliknięcie w plik `vicuna.jar`, w razie problemów [[zerknij tutaj|How to open]]. Po otwarciu się głównego okna wystarczy przeciągnąć pliki do aplikacji.
 
 ## 2. Edycja
-
 Aby szybko dodać opisy dla kilku plików zaznacz je (kliknij na pierwszy, a następnie z wciśniętym Shiftem na ostatni, aby zaznaczyć wszystko wciśnij Ctrl+A), a następnie kliknij w przycisk edycji (pomarańczowa ramka).
 
 ![Główne okno](http://i.imgur.com/RmwO2.png)
