@@ -4,4 +4,4 @@ _Welcome to VicuñaUploader wiki!_
 ### [[How to use VicuñaUploader – quick start|Quick start]]
 [[How to open .jar file|How to open]]
 
-### [[Wiki Lubi Zabytki – szybki start|Wiki Lubi Zabytki]]
+### [[Wiki Lubi Zabytki – szybki start|Wiki Lubi Zabytki]] (Polish only)
