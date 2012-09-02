@@ -13,6 +13,8 @@ Open settings window (<code>Ctrl+T</code>). In fact, default settings are OK for
 3. Here you can put **categories for all files**, semicolon (<code>;</code>) separated.
 4. This field is for **extra wikitext**, eg. templates like [{{Personality rights}}](http://commons.wikimedia.org/wiki/Template:Personality_rights), [{{Trademarked}}](http://commons.wikimedia.org/wiki/Template:Trademarked) as well as OTRS permissions.
 
+#### More information: [[Settings]]
+
 ## 3. Load files
 To load files press <code>Ctrl+Space</code>, use yellow folder icon or just drag them into main window.
 
