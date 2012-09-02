@@ -16,6 +16,8 @@ Open settings window (<code>Ctrl+T</code>). In fact, default settings are OK for
 ## 3. Load files
 To load files press <code>Ctrl+Space</code>, use yellow folder icon or just drag them into main window.
 
+![Main window](http://i.imgur.com/3UEba.png)
+
 ## 4. Add description and select to upload
 Below you can see how to use file panels. If you want to edit multiple files at once select them (just mouse left-click and <code>Shift</code>/<code>Ctrl</code>, you will see panel's darker background).
 
