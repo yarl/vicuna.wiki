@@ -16,7 +16,7 @@ Open settings window (<code>Ctrl+T</code>). In fact, default settings are OK for
 #### More information: [[Settings]]
 
 ## 3. Load files
-To load files press <code>Ctrl+Space</code>, use yellow folder icon or just drag them into main window.
+To load files press <code>Ctrl+Space</code>, use yellow folder icon ![Folder](http://i.imgur.com/i4mvZ.png) or just drag folder/files into main window.
 
 ![Main window](http://i.imgur.com/3UEba.png)
 
