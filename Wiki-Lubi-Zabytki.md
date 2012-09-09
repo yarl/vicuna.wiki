@@ -3,7 +3,13 @@
 [Pobierz VicuñaUploader w wersji **Wiki Lubi Zabytki**](https://github.com/yarl/vicuna/downloads)
 
 ## 1. Start
-Powinno wystarczyć dwukrotne kliknięcie w plik `vicuna.jar`, w razie problemów [[zerknij tutaj|How to open]]. Po otwarciu się głównego okna wystarczy przeciągnąć pliki do aplikacji.
+Powinno wystarczyć dwukrotne kliknięcie w plik `vicuna.jar`, w razie problemów [[zerknij tutaj|How to open]]. 
+
+W ustawieniach (Ctrl+T) sprawdź, czy szablon konkursu jest w polu <tt>Tekst pod licencją</tt> (patrz poniżej).
+
+![Okno ustawień](http://i.imgur.com/ZXI7D.png)
+
+Po otwarciu się głównego okna wystarczy przeciągnąć pliki do aplikacji.
 
 ## 2. Edycja
 Aby szybko dodać opisy dla kilku plików zaznacz je (kliknij na pierwszy, a następnie z wciśniętym Shiftem na ostatni, aby zaznaczyć wszystko wciśnij Ctrl+A), a następnie kliknij w przycisk edycji (pomarańczowa ramka).
