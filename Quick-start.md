@@ -9,8 +9,9 @@ Open settings window (<code>Ctrl+T</code>). In fact, default settings are OK for
 ![Settings form](http://i.imgur.com/kOtig.png)
 
 1. <sup><abbr title="Use wiki markup in this field">[wm]</abbr></sup> Choose **author**. If it's not your own work fill also **source** field (1a)<sup><abbr title="Use wiki markup in this field">[wm]</abbr></sup>.
-2. The most important option – **license** of your files. Recommended one is Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0). You can read about it [at Creative Commons website](http://creativecommons.org/licenses/by-sa/3.0/). Choose <tt>Other license</tt> to write below your own<sup><abbr title="Use wiki markup in this field">[wm]</abbr></sup>.<br />
-You can also put your **attribution** or **credit line** (2a)<sup><abbr title="Use wiki markup in this field">[wm]</abbr></sup>, eg. <code>John Doe / Wikimedia Commons / CC-BY-SA-3.0</code>. See also [Commons page about it](http://commons.wikimedia.org/wiki/Commons:Credit_line).
+2. The most important option – **license** of your files. Recommended one is Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0). You can read about it [at Creative Commons website](http://creativecommons.org/licenses/by-sa/3.0/).<br />
+&bull;&nbsp; Choose <tt>Other license</tt> to write below your own<sup><abbr title="Use wiki markup in this field">[wm]</abbr></sup>, eg. [{{PD-self}}](http://commons.wikimedia.org/wiki/Template:PD-self)<br />
+&bull;&nbsp; You can also put your **attribution** or **credit line** (2a)<sup><abbr title="Use wiki markup in this field">[wm]</abbr></sup>, eg. <code>John Doe / Wikimedia Commons / CC-BY-SA-3.0</code>. See also [Commons page about it](http://commons.wikimedia.org/wiki/Commons:Credit_line).
 3. Here you can put **categories for all files**, semicolon (<code>;</code>) separated.
 4. <sup><abbr title="Use wiki markup in this field">[wm]</abbr></sup> This field is for **extra wikitext**, eg. templates like [{{Personality rights}}](http://commons.wikimedia.org/wiki/Template:Personality_rights), [{{Trademarked}}](http://commons.wikimedia.org/wiki/Template:Trademarked) as well as OTRS permissions.
 
