@@ -3,29 +3,30 @@
 ## 1. Start
 Powinno wystarczyć dwukrotne kliknięcie w plik `vicuna.jar`, w razie problemów [[zerknij tutaj|How to open]]. 
 
-W ustawieniach (Ctrl+T) sprawdź, czy szablon konkursu jest w polu <tt>Tekst pod licencją</tt> (patrz poniżej).
-
-![Okno ustawień](http://i.imgur.com/ZXI7D.png)
+W ustawieniach (Ctrl+T) sprawdź, czy w polu <em>Tekst pod licencją</em> jest szablon konkursu: <tt>{{Wiki Loves Monuments 2013|pl}}</tt> 
 
 Po otwarciu się głównego okna wystarczy przeciągnąć pliki do aplikacji.
 
-## 2. Edycja
-Aby szybko dodać opisy dla kilku plików zaznacz je (kliknij na pierwszy, a następnie z wciśniętym Shiftem na ostatni, aby zaznaczyć wszystko wciśnij Ctrl+A), a następnie kliknij w przycisk edycji (pomarańczowa ramka).
+![Przeciąganie plików do aplikacji](http://i.imgur.com/rNHsq1J.png)
 
-![Główne okno](http://i.imgur.com/XF9DX.png)
+## 2. Edycja pojedynczego pliku
+Aby dodać opis dla pojedynczego pliku należy kliknąć w ikonkę zabytku, wpisać numer ID zabytku a następnie kliknąć <tt>Pobierz</tt>. Jeśli numer się zgadza, opis pliku oraz kategoria zostaną automatycznie uzupełnione danymi zabytku.
 
-Wyskoczy okienko w którym kliknij następnie na `Zabytek`, aby wstawić opis zabytku.
+![Główne okno](http://i.imgur.com/tK8eKxP.png)
 
-![Opis zabytku](http://i.imgur.com/Jq4Fz.png)
+## 3. Edycja wielu plików
+Aby szybko dodać opisy dla kilku plików zaznacz je (kliknij na pierwszy, a następnie z wciśniętym Shiftem na ostatni, aby zaznaczyć wszystko wciśnij Ctrl+A), a następnie kliknij w przycisk edycji (w ramce).
 
-Zatwierdź przez `Zastosuj` a następnie uzupełnij pola `Nazwa` oraz `Kategorie`.
+![Główne okno](http://i.imgur.com/Mh3TeH8.png)
 
-![Opis zabytku](http://i.imgur.com/bn7xw.png)
+W oknie wystarczy kliknąć w ten sam przycisk co w opisie z punktu drugiego, aby uzupełnić opis. Pozostaje tylko wpisać nazwę da pliku. Zdjęcia zostaną automatycznie ponumerowane.
 
-Po kliknięciu `Zapisz` i zaznaczeniu plików (check box po lewej stronie zdjęcia) można przesyłać pliki za pomocą przycisku obok licznika danych (pomarańczowa ramka).
+![Opis zabytku](http://i.imgur.com/ArCofHd.png)
 
-![Główne okno](http://i.imgur.com/8tjcu.png)
+## 4. Przesyłanie
+
+Po zaznaczeniu plików (kolorowy pasek po lewej stronie, zielony kolor oznacza zdjęcie zaznaczone do przesłania) można przesłać je za pomocą przycisku obok licznika danych (prawy dolny róg).
 
 Program sprawdzi, czy nazwy przesyłanych plików są w porządku. Po kliknięciu w `Prześlij` rozpocznie się przesyłanie na serwer.
 
-![Sprawdzanie plików](http://i.imgur.com/f8sUs.png)
+![Sprawdzanie plików](http://i.imgur.com/oR85GyQ.png)
