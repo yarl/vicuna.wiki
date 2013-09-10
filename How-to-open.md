@@ -6,3 +6,6 @@ If you want to run VicuñaUploader you need to have Java Runtime Environment (JR
 ### It's not working! (Microsoft Windows)
 You can use <code>start.bat</code>, and if it's still not working open <code>start.bat</code> in notepad and replace word <code>java</code> with your path to <code>java.exe</code> (eg. <code>C:\Program Files (x86)\Java\jre7\bin\java.exe</code>).
 
+### It's not working! (Linux)
+Open terminal and type:
+<code>java -jar /home/.../vicuna.jar</code>
