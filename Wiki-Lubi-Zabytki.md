@@ -1,9 +1,12 @@
 **Ta strona wyjaśnia jak w łatwy sposób załadować zdjęcia do konkursu Wiki Lubi Zabytki.**
 
+##[Pobierz program](http://yarl.github.io/vicuna/download/vicuna-wikizabytki.zip)
+**Uwaga:** program wymaga Java Runtime Enviroment (JRE), do pobrania [tutaj](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html).
+
 ## 1. Start
 Powinno wystarczyć dwukrotne kliknięcie w plik `vicuna.jar`, w razie problemów [[zerknij tutaj|How to open]]. 
 
-W ustawieniach (Ctrl+T) sprawdź, czy w polu <em>Tekst pod licencją</em> jest szablon konkursu: <tt>{{Wiki Loves Monuments 2013|pl}}</tt> 
+W ustawieniach (Ctrl+T) sprawdź, czy w polu <em>Tekst pod licencją</em> jest szablon konkursu: <tt>{{Wiki Loves Monuments 2013|pl}}</tt>. Ustawienia powinny wyglądać tak jak [na tym obrazku](http://i.imgur.com/lqf8Ivy.png).
 
 Po otwarciu się głównego okna wystarczy przeciągnąć pliki do aplikacji.
 
