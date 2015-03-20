@@ -7,8 +7,6 @@
 [[Settings]]<br />
 [[Geocoding]]
 
-### [[Wiki Lubi Zabytki – szybki start|Wiki Lubi Zabytki]] (Polish only)
-
 <h2 id="credits">Credits</h2>
 External software used:
 - [wiki-java](http://code.google.com/p/wiki-java/) library (GNU GPL)
