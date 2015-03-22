@@ -14,3 +14,6 @@
 
 ### FAQ
 _in progress_
+
+### Other
+* [Video tutorial on YouTube](https://www.youtube.com/playlist?list=PLDNT9TfCZPvIb5M-6gIL2tg_o3RHeGSts) (in Czech)
