@@ -1,15 +1,16 @@
-![Logo](http://i.imgur.com/yVlPs.png)
-###_Welcome to VicuñaUploader wiki!_
+[[How to use VicuñaUploader – quick start|Quick start]]
 
-## Content
-### [[How to use VicuñaUploader – quick start|Quick start]]
-[[How to open .jar file|How to open]]<br />
-[[Settings]]<br />
-[[Geocoding]]
+### Help
+* [[Installation]]
+* [[Main window]]
+* [[File panel]]
+* [[Settings]]
+  * [[General|Settings/General]]
+  * [[File|Settings/File]]
+  * [[Gallery|Settings/Gallery]]
+  * [[Program|Settings/Program]]
+* [[Geocoding]]
 
-<h2 id="credits">Credits</h2>
-External software used:
-- [wiki-java](http://code.google.com/p/wiki-java/) library (GNU GPL)
-- [Metadata Extractor](http://code.google.com/p/metadata-extractor/) library (Apache 2.0)
-- [JMapViewer](http://wiki.openstreetmap.org/wiki/JMapViewer) (GNU GPL)
-- IU icons by [Yusuke Kamiyamane](http://p.yusukekamiyamane.com/)
+
+### FAQ
+_in progress_
