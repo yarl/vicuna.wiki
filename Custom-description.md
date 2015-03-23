@@ -17,7 +17,7 @@ You can use variables that will be replaced by Vicuna. Variables are listed in _
 2. Change `File desc. source` to `from external file`.
 3. Load saved text file.
 
-You can preview description using buttom below:
+You can preview description using button below:
 
 ![Screen](http://i.imgur.com/QEYVNCA.png)
 
