@@ -8,6 +8,8 @@ In order to use custom test as description you need to create new `.txt` file. W
 }}
 ```
 
+> **Caution for Windows users**<br />File needs to be saved using encoding _UTF-8 without [BOM](https://en.wikipedia.org/wiki/Byte_order_mark)_. To do this you can use eg. [Notepad++](http://notepad-plus-plus.org/).
+
 You can use variables that will be replaced by Vicuna. Variables are listed in _List of variables_ section.
 
 ### Load description file to Vicuna
