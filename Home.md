@@ -10,7 +10,7 @@
   * [[Gallery|Settings/Gallery]]
   * [[Program|Settings/Program]]
 * [[Geocoding]]
-
+* [[Custom description]]
 
 ### FAQ
 _in progress_
